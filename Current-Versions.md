@@ -1,2 +1,2 @@
-Code: 1.0.0<br />
-Database: 1.0.0
+Jibarr_Code: 1.0.0<br />
+Jibarr_Database: 1.0.0
