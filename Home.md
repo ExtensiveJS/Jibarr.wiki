@@ -1,1 +1,1 @@
-Welcome to the MediaFileSync wiki!
+Welcome to the Jibarr wiki!
